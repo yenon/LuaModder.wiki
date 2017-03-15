@@ -32,6 +32,9 @@ The io API can be used to create and receive KeyEvends. Keycodes can be found in
 
 >Does what it says, returns mouse coordinates in x,y form.
 
-**`set(Mouse/Key)(Up/Down)Listener(key/button,function)`**
+**`setMouseUpListener(button,function)`**
+**`setMouseDownListener(button,function)`**
+**`setKeyUpListener(key,function)`**
+**`setKeyDownListener(key,function)`**
 
 >Calls the given function whenether the specified key is pressed.
