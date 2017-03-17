@@ -12,5 +12,5 @@ Returns r,g and b of the Pixel at position (x,y).
     screen.readString(x,y,width,height[,scale])
 Tries to read a section of the screen in a Rectangle defined by x,y,width and height. Scale is the amount of upscaling applied to the Rectangle before feeding it to Tesseract, which increases success rate (default: 3)
 
-   screen.readNumber(x,y,width,height[,scale])
+    screen.readNumber(x,y,width,height[,scale])
 Tries to read only Numbers. Beware that this will malfunction if there is any other character except one of these "0123456789,.". Otherwise it behaves the same as readString.
